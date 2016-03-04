@@ -25,4 +25,5 @@ The list of available services:
 Lists current service configuration
 
 Request: `CrowdSourcing/config`
-Response:``
+
+Response: `{"priorities":["normal","low","high"],"statuses":["submitted","assigned","solved","closed"],"mime_types":["image\/jpeg"],"tags":["water rupture","sewage obstruction"]}`
