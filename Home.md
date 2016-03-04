@@ -2,14 +2,20 @@
 
 Crowd-sourcing service enables 
 
-####Work done
+**Work done**
 Basic services implemented
 
-###Work remaining
+**Work remaining**
 Include request validation based on json-schema
 
-###Current issues
+**Current issues**
 No issues
 
 
 ##Details
+The list of available services:
+1. List configuration
+2. Create an event
+3. List events
+4. Upload comment
+5. Change event status
