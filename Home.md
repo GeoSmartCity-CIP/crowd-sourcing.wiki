@@ -14,11 +14,11 @@ No issues
 
 ## Details
 The list of available services:
-1. List configuration
-2. Create an event
-3. List events
-4. Upload comment
-5. Change event status
+1. 1. 1. List configuration
+1. 1. 2. Create an event
+1. 1. 3. List events
+1. 1. 4. Upload comment
+1. 1. 5. Change event status
 
 
 ### List configuration
