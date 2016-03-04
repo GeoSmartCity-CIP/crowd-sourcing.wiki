@@ -1,4 +1,4 @@
-#Crowd-Sourcing Service
+# Crowd-Sourcing Service
 
 Crowd-sourcing service enables 
 
@@ -12,10 +12,17 @@ Include request validation based on json-schema
 No issues
 
 
-##Details
+## Details
 The list of available services:
 1. List configuration
 2. Create an event
 3. List events
 4. Upload comment
 5. Change event status
+
+
+### List configuration
+Lists current service configuration
+
+Request: `CrowdSourcing/config`
+Response:``
