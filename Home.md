@@ -2,13 +2,13 @@
 
 Crowd-sourcing service enables 
 
-**Work done**
+**Work done**<br/>
 Basic services implemented
 
-**Work remaining**
+**Work remaining**<br/>
 Include request validation based on json-schema
 
-**Current issues**
+**Current issues**<br/>
 No issues
 
 
