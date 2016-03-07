@@ -11,7 +11,7 @@ Attribute `user` holds user identification, i.e. user id and password. The attri
 
 Attribute `location` contains coordinates of a place where the event occured and CRS of the coordinates. The attribute is *obligatory*.
 
-If attribute `datetime` is not available, current time is used a creation time of the event. This is usually not a problem as client is in the most cases online. However, in case of offline mode, when the event is submitted to server after some time after its creation, creation time may be inacurate.
+Attribute `datetime` represents a creation time of the event. The attribute is *optional*. If not present, current time is used. This is usually not a problem as client is in the most cases online.
 
 
     {
