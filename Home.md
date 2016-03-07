@@ -22,6 +22,8 @@ Different pilots require different approach to user authentication and authoriza
 The list of available services:<br/>
 [List configuration](list-configuration)
 
+[User Registration](user-registration)
+
 [Create event](create-event)
 
 [List events](list-event)
