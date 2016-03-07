@@ -20,11 +20,15 @@ Different pilots require different approach to user authentication and authoriza
 
 
 The list of available services:<br/>
-1. List configuration<br/>
-2. Create an event<br/>
-3. List events<br/>
-4. Upload comment<br/>
-5. Change event status<br/>
+[List configuration](list-configuration)
+
+[Create event](create-event)
+
+[List events](list-event)
+
+[Upload comment](upload-comment)
+
+[Change event status](change-event-status)
 
 ### Status Code
 The services respond with standard HTTP/1.1 response codes. For example, 200 OK is reported if everything is fine. 4XX status codes are returned when an error occures, for example 417 Expectation Failed. In case of a problem message body contains problem description.
@@ -76,4 +80,3 @@ Request body example:
        "datetime": "2016-03-07T15:48:36Z",
        "status": "submitted"
     }
-
