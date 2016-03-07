@@ -31,3 +31,10 @@ Attribute `media` is *optional* and contains mime type and reference to data. Da
        "priority": "normal",
        "datetime": "2016-03-07T15:48:36Z"
     }
+
+Attribute `media` contains multiple objects if multiple attachments are part of the event.
+
+       "media": [
+          {"mime-type": "image/jpeg", "uri": "part://1"},
+          {"mime-type": "image/jpeg", "uri": "part://2"}
+       ]
