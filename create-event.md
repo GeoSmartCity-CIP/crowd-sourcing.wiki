@@ -4,7 +4,12 @@ Event is created
 Attribute `id` uniquelly identifies the newly created event. UUID is expected as the identifier. The attribute is *optional*, if not used a new UUID is generated on the server side.
 
 Attribute `description` is a free text describing the event. The attribute is *optional*.
+
 Attribute `priority` is optional. If not presented value of property `priority-default` will be used.
+
+Attribute `user` holds user identification, i.e. user id and password. The attribute is optional if user authentification isn't required.
+
+Attribute `location` contains coordinates of a place where the event occured and CRS of the coordinates. The attribute is *obligatory*.
 
 If attribute `datetime` is not available, current time is used a creation time of the event. This is usually not a problem as client is in the most cases online. However, in case of offline mode, when the event is submitted to server after some time after its creation, creation time may be inacurate.
 
@@ -13,7 +18,10 @@ If attribute `datetime` is not available, current time is used a creation time o
        "id": "FB69EEF4-8FCB-4EFB-9F8A-EB6314B8A53B",
        "description": "Event with one attachment",
        "media": [{"mime-type": "image/jpeg", "uri": "part://1"}],
-       "user": "mole",
+       "user": {
+          "id": "mole",
+          "password": "tunnel"
+       },
        "location": {
           "lat": 23.43,
           "lon": 33.1,
