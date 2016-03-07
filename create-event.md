@@ -1,6 +1,9 @@
 # Event Creation
 Event is created 
 
+Attribute `id` uniquelly identifies the newly created event. UUID is expected as the identifier. The attribute is *optional*, if not used a new UUID is generated on the server side.
+
+Attribute `description` is a free text describing the event. The attribute is *optional*.
 Attribute `priority` is optional. If not presented value of property `priority-default` will be used.
 
 If attribute `datetime` is not available, current time is used a creation time of the event. This is usually not a problem as client is in the most cases online. However, in case of offline mode, when the event is submitted to server after some time after its creation, creation time may be inacurate.
