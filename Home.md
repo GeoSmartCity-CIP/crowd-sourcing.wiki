@@ -13,6 +13,10 @@ No issues
 
 
 ## Details
+
+### Status Code
+The services respond with standard HTTP/1.1 response codes. For example, 200 OK is reported if everything is fine. 4XX status codes are returned when an error occures, for example 417 Expectation Failed. In case of a problem message body contains problem description.
+
 ### Settings
 Various settings can be applied ...
 #### Login Required
@@ -32,39 +36,3 @@ The list of available services:<br/>
 
 [Change event status](change-event-status)
 
-### Status Code
-The services respond with standard HTTP/1.1 response codes. For example, 200 OK is reported if everything is fine. 4XX status codes are returned when an error occures, for example 417 Expectation Failed. In case of a problem message body contains problem description.
-
-
-### User Registration
-Registers a new user. 
-
-Request URL: `user/register`
-
-Request body example:
-
-    {
-       "id": "mole",
-       "email": "mole@molehill.garden",
-       "role": "driller",
-       "organization": "Earth Moving",
-       "password": "tunnel"
-    }
-
-### Event Creation
-
-
-    {
-       "id": "FB69EEF4-8FCB-4EFB-9F8A-EB6314B8A53B",
-       "description": "Event with one attachment",
-       "media": [{"mime-type": "image/jpeg", "uri": "part://1"}],
-       "user": "mole",
-       "location": {
-          "lat": 23.43,
-          "lon": 33.1,
-          "crs": "epsg:4326"
-       },
-       "priority": "normal",
-       "datetime": "2016-03-07T15:48:36Z",
-       "status": "submitted"
-    }
