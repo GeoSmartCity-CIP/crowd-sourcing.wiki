@@ -20,6 +20,7 @@ Various filters can be applied to the listing.
 
 ### BBOX
 Limits number of events to those with location inside given bounding box.
+
     "bbox": {
        "lat-min": 23,
        "lon-min": 33.1,
@@ -28,4 +29,11 @@ Limits number of events to those with location inside given bounding box.
        "crs": "epsg:4326"
     }
 
+### Datetime
+Number of listed events can be limited by `datetime` attribute. Time can be specified by attributes `from` and `to`. Either one of the attributes or both can be used.
+
+    "datetime": {
+       "from": "2014-12-03T00:00:00",
+       "to": "2015-12-03T00:00:00"
+    }
 
