@@ -15,4 +15,17 @@ List of events can be obtained from `event/list`. It returns JSON-formatted data
        ...
     ]
 
+## Filters
+Various filters can be applied to the listing.
+
+### BBOX
+Limits number of events to those with location inside given bounding box.
+    "bbox": {
+       "lat-min": 23,
+       "lon-min": 33.1,
+       "lat-max": 24,
+       "lon-max": 33.1,
+       "crs": "epsg:4326"
+    }
+
 
