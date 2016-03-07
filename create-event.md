@@ -13,6 +13,7 @@ Attribute `location` contains coordinates of a place where the event occured and
 
 Attribute `datetime` represents a creation time of the event. The attribute is *optional*. If not present, current time is used. This is usually not a problem as client is in the most cases online.
 
+Attribute `media` is *optional* and contains mime type and reference to data. Data is passed in form of multipart request. 
 
     {
        "id": "FB69EEF4-8FCB-4EFB-9F8A-EB6314B8A53B",
