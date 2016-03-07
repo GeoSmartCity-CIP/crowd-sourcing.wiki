@@ -33,20 +33,6 @@ The list of available services:<br/>
 ### Status Code
 The services respond with standard HTTP/1.1 response codes. For example, 200 OK is reported if everything is fine. 4XX status codes are returned when an error occures, for example 417 Expectation Failed. In case of a problem message body contains problem description.
 
-### List configuration
-Lists current service configuration. The configuration contains allowed values of the following properties: priority, status, mime_type and tag. The values should be offered to user via GUI.
-
-Request URL: `config`
-
-Response example
-
-    {
-       "priorities":["normal","low","high"],
-       "statuses":["submitted","assigned","solved","closed"],
-       "mime_types":["image/jpeg"],
-       "tags":["water rupture","sewage obstruction"]
-    }
-
 
 ### User Registration
 Registers a new user. 
