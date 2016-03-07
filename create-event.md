@@ -1,5 +1,7 @@
 # Event Creation
-Event is created 
+Event is submitted via HTTP POST method. 
+
+URL `event/create`
 
 Attribute `id` uniquelly identifies the newly created event. UUID is expected as the identifier. The attribute is *optional*, if not used a new UUID is generated on the server side.
 
