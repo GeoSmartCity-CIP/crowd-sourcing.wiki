@@ -30,10 +30,15 @@ Limits number of events to those with location inside given bounding box.
     }
 
 ### Datetime
-Number of listed events can be limited by `datetime` attribute. Time can be specified by attributes `from` and `to`. Either one of the attributes or both can be used.
+Number of listed events can be limited by `datetime` attribute. Time can be specified by attributes `from` and `to`. Either one of the attributes or both can be used. For example, the following filter limits events to those created in the given period of time.
 
     "datetime": {
        "from": "2014-12-03T00:00:00",
        "to": "2015-12-03T00:00:00"
     }
 
+Only one boundary may be specified. For instance the following will list only events created after December 3 2014. Alternatively, attribute `to` can be used.
+
+    "datetime": {
+       "from": "2014-12-03T00:00:00"
+    }
