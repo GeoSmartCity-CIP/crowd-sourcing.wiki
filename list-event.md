@@ -1,5 +1,5 @@
 # List Events
-List of events can be obtained from `event/list`. It returns JSON-formatted data.
+List of events can be obtained from `event/list`. It returns JSON-formatted data. For example, the following is output of the service:
 
     [
        {
@@ -16,7 +16,12 @@ List of events can be obtained from `event/list`. It returns JSON-formatted data
     ]
 
 ## Filters
-Various filters can be applied to the listing.
+Various filters can be applied to the listing. They can be combined together. If doing so the subconditions are logically *AND*ed.
+
+    "filter": {
+       ...
+    }
+
 
 ### BBOX
 Limits number of events to those with location inside given bounding box.
@@ -42,3 +47,14 @@ Only one boundary may be specified. For instance the following will list only ev
     "datetime": {
        "from": "2014-12-03T00:00:00"
     }
+
+### User
+Events can be also selected by creator.
+
+    "user": "mole"
+
+### Priority
+Priority can be used as a filter parameter, too. In this case list of priorities can be specified.
+
+    "priority": [ "normal", "high" ]
+
