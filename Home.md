@@ -35,5 +35,5 @@ The list of available services:
 
 [Upload comment](upload-comment)
 
-[Change event](change-event-status)
+[Change event](change-event)
 
