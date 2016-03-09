@@ -25,9 +25,9 @@ Different pilots require slightly different behaviour of tha service. For exampl
 
 [Authentication](authentication)
 
-[List configuration](list-configuration)
-
 [User Registration](user-registration)
+
+[List configuration](list-configuration)
 
 [Create event](create-event)
 
