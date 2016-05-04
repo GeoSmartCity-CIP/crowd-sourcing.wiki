@@ -58,8 +58,9 @@ The following tables are important to setup the service:
 * `tag` contains tags that can be associated with an event.
 
 ### Service
-The service is distributed as a war (web archive) file. It should be copied into ... directory of your Tomcat installation.
-
+The service is distributed as a war (web archive) file.  It should be copied into ```webapps``` directory of your Tomcat installation.
+If you are on Windows platform the supposed directory is ```C:/Users/{user}/Workspaces/Tomcat{version}_webapps/```
+and for Linux distributions it should be ```/var/lib/tomcat{version}/webapps/```.
 The service comes preconfigured with connection to postgresql running at port 5432 on localhost. The values, along with database user and password can be--and should be--changed in file web.xml.
 
 
