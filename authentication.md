@@ -4,12 +4,21 @@ Different pilots require different approach to user authentication and authoriza
 
 Request URL: `login`
 
+Request body example
     {
        "user": {
-          "id": "USERNAME",
-          "password": "PASSWORD"
+          "id": "mole",
+          "password": "molehill"
        }
     }
 
-Value `login-required` stored in table `property` decides if authentication is required. Note that default value is `false`, i.e. if the property isn't provided the authentiacation isn't required.
+Response body example
+    {
+       "id": "mole",
+       "email": "mole@molehill.garden",
+       "organization": "Earth Moving",
+       "role": ["admin]"
+    }
 
+#### Database configuration
+Value `login-required` stored in table `property` decides if authentication is required. Note that default value is `false`, i.e. if the property isn't provided the authentiacation isn't required.
