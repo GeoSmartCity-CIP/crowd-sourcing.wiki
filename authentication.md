@@ -5,6 +5,7 @@ Different pilots require different approach to user authentication and authoriza
 Request URL: `login`
 
 Request body example
+
     {
        "user": {
           "id": "mole",
@@ -13,6 +14,7 @@ Request body example
     }
 
 Response body example
+
     {
        "id": "mole",
        "email": "mole@molehill.garden",
