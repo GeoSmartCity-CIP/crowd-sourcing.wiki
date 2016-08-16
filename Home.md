@@ -4,11 +4,7 @@ Crowd-sourcing service enables
 
 **Work done**<br/>
 Basic services implemented
-
-cca 80%
-
-**Work remaining**<br/>
-Implement user management services, such as change password, ... Include request validation based on json-schema.
+100%
 
 **Current issues**<br/>
 Clarify if a global authentication and authorization service will be available or pilot specific service of that functionality wil be used for each pilot.
