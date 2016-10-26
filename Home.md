@@ -6,10 +6,6 @@ Crowd-sourcing service enables
 Basic services implemented
 100%
 
-**Current issues**<br/>
-Clarify if a global authentication and authorization service will be available or pilot specific service of that functionality wil be used for each pilot.
-
-
 ## Details
 The service is in fact a set of HTTP (sub)services. Most of the services allow POST method only.
 
