@@ -1,10 +1,6 @@
 # Crowd-Sourcing Service
 
-Crowd-sourcing service enables 
-
-**Work done**<br/>
-Basic services implemented
-100%
+Crowd-sourcing service is a collection of services that allows management of platform. The management includes overview of reported events, modification of event states, etc.
 
 ## Details
 The service is in fact a set of HTTP (sub)services. Most of the services allow POST method only.
